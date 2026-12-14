@@ -1,0 +1,29 @@
+{
+  "page": 1,
+  "limit": 8,
+  "total": 12,
+  "items": [
+    {
+      "slug": "rosamari",
+      "title": "Rosa María · Psicología",
+      "summary": "Landing con motion y ficha de servicios.",
+      "tags": ["salud", "motion"],
+      "thumbUrl": "https://muestras.serviciosvoid.com/previews/rosamari/thumb.webp",
+      "previewVideoUrl": "https://muestras.serviciosvoid.com/previews/rosamari/preview.mp4",
+      "demoUrl": "https://muestras.serviciosvoid.com/rosamari/",
+      "hasData": true,
+      "publishedAt": "2026-03-01T00:00:00Z"
+    },
+    {
+      "slug": "atelier-nova",
+      "title": "Atelier Nova",
+      "summary": "Catálogo corto con animaciones de producto.",
+      "tags": ["retail", "animacion"],
+      "thumbUrl": "https://muestras.serviciosvoid.com/previews/atelier-nova/thumb.webp",
+      "previewVideoUrl": null,
+      "demoUrl": "https://muestras.serviciosvoid.com/atelier-nova/",
+      "hasData": true,
+      "publishedAt": "2026-03-10T00:00:00Z"
+    }
+  ]
+}
